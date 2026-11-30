@@ -11,7 +11,9 @@
 </div>
 
 ## Selected work
-
+<a href="https://github.com/aryan99dev/codelens-ai">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=aryan99dev&repo=codelens-ai&theme=tokyonight" alt="CodeLens AI" />
+</a>
 <a href="https://github.com/aryan99dev/Portfolio"><img src="cards/repo-1-portfolio.svg" width="100%" alt="Portfolio - Next.js · React · TypeScript" /></a>
 <a href="https://github.com/aryan99dev/Prism"><img src="cards/repo-2-prism.svg" width="100%" alt="Prism - React · TypeScript · Vite · Tailwind · Appwrite" /></a>
 <a href="https://github.com/aryan99dev/Movie-App"><img src="cards/repo-3-movie-app.svg" width="100%" alt="Movie-App - React · Vite · Tailwind CSS" /></a>
