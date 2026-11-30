@@ -2,7 +2,7 @@
 
 <img src="cards/hero.svg" width="100%" alt="Aryan Sharma - FULLSTACK DEVELOPER · BCA STUDENT" />
 
-<a href="https://github.com/aryan99dev/Portfolio"><img src="cards/tile-build.svg" width="32.5%" alt="Build — 3 featured projects" /></a>
+<a href="https://github.com/aryan99dev/Portfolio"><img src="cards/tile-build.svg" width="32.5%" alt="Build — 4 featured projects" /></a>
 <a href="https://github.com/aryan99dev?tab=repositories"><img src="cards/tile-explore.svg" width="32.5%" alt="Brand — all repositories" /></a>
 <a href="mailto:aryan99dev00@gmail.com"><img src="cards/tile-connect.svg" width="32.5%" alt="Learn — BCA student at Shoolini" /></a>
 
@@ -11,12 +11,11 @@
 </div>
 
 ## Selected work
-<a href="https://github.com/aryan99dev/codelens-ai">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=aryan99dev&repo=codelens-ai&theme=tokyonight" alt="CodeLens AI" />
-</a>
+
 <a href="https://github.com/aryan99dev/Portfolio"><img src="cards/repo-1-portfolio.svg" width="100%" alt="Portfolio - Next.js · React · TypeScript" /></a>
 <a href="https://github.com/aryan99dev/Prism"><img src="cards/repo-2-prism.svg" width="100%" alt="Prism - React · TypeScript · Vite · Tailwind · Appwrite" /></a>
 <a href="https://github.com/aryan99dev/Movie-App"><img src="cards/repo-3-movie-app.svg" width="100%" alt="Movie-App - React · Vite · Tailwind CSS" /></a>
+<a href="https://github.com/aryan99dev/codelens-ai"><img src="cards/repo-4-codelens-ai.svg" width="100%" alt="CodeLens AI - TypeScript · Node.js · AI" /></a>
 
 <div align="center">
 
