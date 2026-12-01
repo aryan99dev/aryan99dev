@@ -18,9 +18,9 @@
 </g>
 </g>
 <g class="enter" style="animation-delay:0.25s"><text x="28" y="44" class="mono" font-size="12" font-weight="600" letter-spacing="2" fill="#ffffff" opacity="0.95">BUILD</text>
-<g class="arrow-shift"><animateTransform attributeName="transform" type="translate" values="0,0; 4,0; 0,0" dur="2.2s" repeatCount="indefinite"/><text x="272" y="44" class="sans" font-size="18" font-weight="bold" text-anchor="end" fill="#ffffff">&#x2192;</text></g>
-<text x="26" y="156" class="serif" font-size="48" fill="#ffffff">3 <tspan font-style="italic">projects</tspan></text>
-<text x="28" y="214" class="sans" font-size="14" fill="#ffffff" opacity="0.95">Portfolio, Prism and Movie-App.</text>
+<g class="arrow-shift"><animateTransform attributeName="transform" type="translate" values="0,0; 4,0; 0,0" dur="2.2s" repeatCount="indefinite"/><text x="272" y="44" class="sans" font-size="18" font-weight="bold" text-anchor="end" fill="#ffffff">→</text></g>
+<text x="26" y="156" class="serif" font-size="48" fill="#ffffff">4 <tspan font-style="italic">projects</tspan></text>
+<text x="28" y="214" class="sans" font-size="14" fill="#ffffff" opacity="0.95">Portfolio, Prism, Movie-App &amp; CodeLens AI.</text>
 <text x="28" y="238" class="sans" font-size="14" fill="#ffffff" opacity="0.95">Built with Next.js, React &amp; TypeScript.</text>
 </g>
 </svg>
